@@ -7,8 +7,6 @@ import type { Transporter } from 'nodemailer';
 import type { OpenAPIObject } from 'openapi3-ts/oas30';
 import type { Accountability } from './accountability.js';
 import type { TransformationSet } from './assets.js';
-import type { LoginResult } from './authentication.js';
-import type { ApiCollection, RawCollection } from './collection.js';
 import type { DeploymentConfig, Project, ProviderType, StoredProject } from './deployment.js';
 import type { ActionHandler } from './events.js';
 import type { ExportFormat } from './export.js';
